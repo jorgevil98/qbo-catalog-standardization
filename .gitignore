@@ -1,0 +1,10 @@
+Credenciales/
+__pycache__/
+*.pyc
+*.log
+*.xlsx
+*.xlsm
+*.csv
+.env
+*.json
+QBO_Tax_Output_V2/
